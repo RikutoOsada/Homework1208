@@ -43,4 +43,5 @@ int main()
 		<< "平均値は＞" << average;
 
 	delete[] array;
+
 }
