@@ -6,7 +6,6 @@ void Clculate(int* array, int n,float& total,float& average) {
 	for (int i = 0; i < n; i++) {
 		total += array[i];
 	}
-
 	average = total / n;
 
 }
